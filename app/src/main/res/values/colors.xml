@@ -11,5 +11,7 @@
     <color name="widget_sage">#FF6B8E23</color>
     <color name="widget_dark_forest">#FF2C3E35</color>
     <color name="widget_muted_forest">#FF5C6F64</color>
+    <color name="widget_sage_container">#FFE8EFDA</color>
+    <color name="widget_reflection_surface">#FFF2F3E9</color>
     <color name="widget_button_text">#FFFFFFFF</color>
 </resources>
